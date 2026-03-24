@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node convert-to-js.cjs)",
+      "Bash(npm run:*)",
+      "Bash(wc -l /c/Users/leona/Downloads/El_bueno-main/El_bueno-main/app/pages/*.jsx)"
+    ]
+  }
+}
